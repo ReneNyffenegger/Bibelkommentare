@@ -34216,7 +34216,7 @@
 #}
 #1koe-9-11 {
  {
-  <i>20 Städte, die Salomo dem Hiram gegeben atte</i> vgl §2chr-8-2
+  <i>20 Städte, die Salomo dem Hiram gegeben hatte</i> vgl §2chr-8-2
  }
  {
   <i>Galiläa</i> scheint in Naphtali zu liegen: <a class='kom' href='#Ijos-20-7'>Jos&nbsp;20,7</a>
@@ -47882,7 +47882,10 @@
 #}
 #ps-2-2 {
  {
-  Vgl §ps-33-11, §ps-48-5
+  Vgl §apg-4-26, §offb-11-15, §ps-48-5
+ }
+ {
+  <i>Die Fürsten ratschlagen</i>, vgl §ps-33-11
  }
 #}
 #ps-2-4 {
@@ -59961,6 +59964,9 @@
   <i>Karfunkel</i> (<span class='hebr'>לְאַבְנֵ֣י אֶקְדָּ֑ח</span>, Strongs 68 + 688), kommt (offenbar) nur einmal im Alten Testament vor und ist ein anderes Wort wie in
   <a href='http://bibel.renenyffenegger.ch/hes_27.html#v16'>Hes&nbsp;27,16</a> oder <a href='http://bibel.renenyffenegger.ch/hes_28.html#v13'>Hes&nbsp;28,13</a>.
  }
+ {
+  TODO: <i>Edelsteine</i> (<span class='hebr'>אַבְנֵי־חֵֽפֶץ</span>) bedeutet wohl etwa «Steine der Lust» oder «Steine des Wohlgefallens». Sch2K übersetzt mit «köstliche Steine».
+ }
 #}
 @}
 @Jesaja 55 {
@@ -63691,6 +63697,11 @@
  }
  {
   <i>von Zoar … bis Eglath-Schelischija</i> vgl §jes-15-5
+ }
+#}
+#jer-48-38 {
+ {
+  <i>wie ein Gefäß, an dem man kein Gefallen hat</i> vgl §hos-8-8
  }
 #}
 #jer-48-40 {
@@ -68697,6 +68708,9 @@
  }
 #}
 #hos-8-8 {
+ {
+  <i>wie ein Gefäß geworden, an welchem man kein Gefallen hat</i> vgl §jer-48-38
+ }
  {
   Beachte: → biblisches/Grundtext/LXX übersetzt einen Teil des Verses mit <span class='gr'>ως σκευος αχρηστον</span> («wie ein unnützes Gefäss»). Das Wort
   <span class='gr'>αχρηστον</span> ist ein Homonym zu <span class='gr'>ἄχριστον</span> (etwa «ohne Christus»).
@@ -87222,15 +87236,12 @@
 #lk-24-31 {
  {
   Hier werden die <i>Augen der Jünger aufgetan</i>, nachdem sie das vom Herrn angebotene Brot essen. Die Augen der ersten Menschen wurden ebenfalls aufgetan, nachdem sie die von der Schlange angebotene verbotene Frucht
-  assen, vgl §1mo-3-5-ff. Nachdem die Augen wurden erkannten die Jünger den Herrn; Adam und Eva aber, dass sie nackt waren.
+  aßen, vgl §1mo-3-5-ff. Nachdem die Augen aufgetan waren, erkannten die Jünger den Herrn; Adam und Eva aber, dass sie nackt waren.
  }
 #}
 #lk-24-32 {
  {
-  <i>Schriften</i>: §Vlk-24-27
- }
- {
-  <i>Schriften öffnen</i> vgl §Vlk-24-45, §lk-4-17
+  <i>Schriften öffnen</i> vgl §Vlk-24-27, §Vlk-24-45, §lk-4-17
  }
 #}
 #lk-24-33 {
@@ -92784,7 +92795,7 @@
 #}
 #apg-4-26 {
  {
-  <i>Herr und seinen Christus</i> vgl §offb-11-15
+  <i>Herr und seinen Christus</i> vgl §ps-2-2, §offb-11-15
  }
  {
   → biblisches/Grundtext/Wörter/epi-o-autos
@@ -100973,6 +100984,9 @@
  {
   <i>Friede und Freude im Heiligen Geist</i> vgl §roem-15-13
  }
+ {
+  <i>Denn as Reich Gottes ist nicht …</i> vgl §1kor-4-20
+ }
 #}
 #roem-14-18 {
  {
@@ -102307,7 +102321,10 @@
 #}
 #1kor-4-20 {
  {
-         <i>Kraft</i>: <a class='kom' href='#Iroem-1-16'>Röm&nbsp;1,16</a>.
+  <i>denn das Reich Gottes besteht nicht …</i> vgl §roem-14-17
+ }
+ {
+  <i>Kraft</i>: <a class='kom' href='#Iroem-1-16'>Röm&nbsp;1,16</a>.
  }
 #}
 #1kor-4-21 {
@@ -122314,7 +122331,7 @@ Galatians 3:15-21  The law does not void God’s promises June 29, 2014
   <i>laute Stimmen</i>: Vgl mit dem Schweigen beim siebten Siegel, §offb-8-1
  }
  {
-  <i>unserem Herrn und seinem Christus</i> vgl §apg-4-26
+  <i>unserem Herrn und seinem Christus</i> vgl §ps-2-2, §apg-4-26
  }
  {
   <i>er wird hersschen von Ewigkeit zu Ewigkeit</i> vgl §dan-7-14, §offb-22-5
