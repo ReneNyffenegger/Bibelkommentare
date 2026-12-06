@@ -29893,6 +29893,8 @@
 #1sam-10-19 {
  {
   <i>ihr habt euren Gott verworfen</i> vgl §+1sam-8-7. Jehova wird später Saul verwerfen: §1sam-15-23
+ <br>
+  <i>… der euch aus allen euren Übeln und euren Drangsalen gerettet hat</i> vgl §1sam-26-24
  }
 #}
 #1sam-10-21 {
@@ -31170,6 +31172,11 @@
   <a class='kom' href='#I1sam-15-24'>1.&nbsp;Sam&nbsp;15,24</a>.
  }
 #}
+#1sam-26-24 {
+ {
+  <i>er möge mich erretten aus aller Bedrängnis</i> vgl §2sam-4-9, §1sam-10-19
+ }
+#}
 @}
 @1. Samuel 27 {
 #1sam-27-1 {
@@ -31718,6 +31725,11 @@
  }
  {
   TODO: 'gelähmt war': der Niphal von <span class='hebr'>פָּסַח</span> (Strongs 6452) (vgl <a class='kom' href='#I2mo-12-13'>2.&nbsp;Mo&nbsp;12,13</a>).
+ }
+#}
+#2sam-4-9 {
+ {
+  <i>So wahr Jehova lebt, der meine Seele erlöst hat aus aller Bedrängnis</i> vgl §1koe-1-29, §1sam-26-24
  }
 #}
 #2sam-4-10 {
@@ -33267,6 +33279,11 @@
 #1koe-1-13 {
  {
   TODO: → biblisches/Personen/David machte Salomo zum König über Israel (<a href='http://bibel.renenyffenegger.ch/1chr_23.html#v1'>1.&nbsp;Chr&nbsp;23,1</a>).
+ }
+#}
+#1koe-1-29 {
+ {
+  <i>So wahr Jehova lebt, der meine Seele aus aller Bedrängnis erlöst hat</i> §2sam-4-9
  }
 #}
 #1koe-1-33 {
@@ -68007,6 +68024,9 @@
  «Von der Zeit an, … bis ein Gesalbter, …kommt, sind es sieben Wochen; und zweiundsechzig Wochen lang werden Plätze und Strassen wiederhergestellt …».
  }
  {
+  <i>Drangsal</i>: <span class='hebr'>צ֖וֹק</span> (Strongs 6695), an anderen Orten auch mit «Angst» od. «angstvoll» übersetzt. In §dan-12-1 wird ein anderes Wort mit «Drangsal» übersetzt.
+ }
+ {
   TODO: Angeblich fehlt im Grundtext der Artikel vor »Messias«, so dass mit »ein Gesalbter« übersetzt werden müsste.
  }
  {
@@ -68324,6 +68344,9 @@
  }
  {
   → biblisches/Eigene-Uebersetzung/Konkordanz/Engel/Michael, §offb-12-7
+ }
+ {
+  <i>Drangsal</i>: §+dan-9-25
  }
  {
   TODO: Völker gab's wohl erst seit <a class='kom' href='#I1mo-10-5'>1. Mo 10,5/21/31</a>.
