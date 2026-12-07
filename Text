@@ -15979,10 +15979,7 @@
 #}
 #3mo-18-28 {
  {
-  <i>damit das Land euch nicht ausspeie</i> vgl §3mo-20-22
- }
- {
-  TODO: ausspeien, vgl §offb-3-16
+  <i>damit das Land euch nicht ausspeie</i> vgl §3mo-20-22, s. a. §offb-3-16
  }
 #}
 @}
@@ -19309,9 +19306,11 @@
 #}
 #4mo-18-21 {
  {
-  Den Söhnen Levis wird der <b>Zehnte</b> als → biblisches/Eigene-Uebersetzung/Konkordanz/Israel/Stämme/Levi#levi-kein-erbteil[Erbteil] gegeben. Der Zehnte für Levi wurde durch Abraham an Melchisdedek entrichtet
-         (§hebr-7-9, §1mo-14-20).
-         <br>Siehe auch §+3mo-27-30.
+  Den Söhnen Levis wird der <b>Zehnte</b> als → biblisches/Eigene-Uebersetzung/Konkordanz/Israel/Stämme/Levi#levi-kein-erbteil[Erbteil] gegeben. Der Zehnte für Levi wurde durch Abraham an Melchisedek entrichtet (§hebr-7-9, §1mo-14-20).
+ <br>
+  In §hes-48-13 wird den Leviten kein Erbteil gegeben.
+ <br>
+  Siehe auch §+3mo-27-30.
  }
  {
   TODO: hätte dieses Gesetz für Micha gegolten: <a class='kom' href='#Iri-17-10'>Ri&nbsp;17,10</a>?
@@ -55184,6 +55183,11 @@
   <i>Leckerbissen</i>: <a class='kom' href='#I1mo-27-4'>1.&nbsp;Mo&nbsp;27,4</a>.
  }
 #}
+#spr-23-8 {
+ {
+  <i>ausspeien</i> vgl §spr-25-16
+ }
+#}
 #spr-23-10 {
  {
    <i>Die Grenze verrücken</i>: <a class='kom' href='#Ispr-22-28'>Spr&nbsp;22,28</a>.
@@ -55252,7 +55256,7 @@
 #}
 #spr-24-13 {
  {
-  <i>Honig essen</i>: <a href='http://bibel.renenyffenegger.ch/spr_25.html#v16'>Spr&nbsp;25,16</a>, <a href='http://bibel.renenyffenegger.ch/spr_25.html#v27'>Spr&nbsp;25,27</a>.
+  <i>Honig essen</i>: §spr-25-16, §spr-25-27.
  }
 #}
 #spr-24-19 {
@@ -55321,7 +55325,10 @@
 #}
 #spr-25-16 {
  {
-  <i>Honig essen</i>: <a class='kom' href='#Ispr-24-13'>Spr&nbsp;24,13</a>.
+  <i>Honig essen</i>: §+spr-24-13
+ }
+ {
+  <i>ausspeien</i> vgl §spr-23-8
  }
 #}
 #spr-25-18 {
@@ -66683,6 +66690,11 @@
   TODO: <i>Zadok</i>: <a class='kom' href='#I2sam-8-17'>2.&nbsp;Sam&nbsp;8,17</a>.
  }
 #}
+#hes-48-13 {
+ {
+  Beachte: Hier kriegen die Leiten ein Erbteil, in §4mo-18-21-24 kriegen sie kein Erbteil.
+ }
+#}
 #hes-48-28 {
  {
   → biblisches/Orte/Meriba#wasser-von-meriba[Wasser Meriba Kades]
@@ -68037,7 +68049,8 @@
 #}
 #dan-9-26 {
  {
-  <i>Zerstörung der Stadt und des Heiligtums</i>: §lk-21-20
+  <i>Zerstörung der Stadt und des Heiligtums</i>: §mt-24-2, §lk-21-6, §lk-21-20
+ <br>
   <i>Krieg</i>: vgl §mt-24-6, §lk-21-9 (nicht das Ende)
  }
  {
@@ -76777,7 +76790,7 @@
 #}
 #mt-24-2 {
  {
-  §mk-13-2, §lk-21-6
+  <i>Kein Stein wird auf dem anderen gelassen</i>, vgl §mk-13-2, §lk-21-6, §dan-9-26
  }
 #}
 #mt-24-3 {
@@ -76788,14 +76801,17 @@
   → biblisches/Eigene-Uebersetzung/Konkordanz/Zeichen
  }
  {
-  <a href='https://renenyffenegger.ch/Biblisches/Synopsen/Endzeitrede.html'>Endzeitrede (Synopse)</a>  
- }
- {
   Vgl <i>Vollendung</i> (<span class='gr'>συντέλεια</span>, Strongs 4930, in Sch2K mit «Ende» übersetzt) mit «Ende» (<span class='gr'>τέλος</span>, Strongs 5056)
   in den Versen 6, 13 und 14.
  }
  {
   Beachte: das → biblisches/Bücher/Evangelien/Matthäus[Matthäusevangelium] endet mit dem Ausdruck → biblisches/Eigene-Uebersetzung/Konkordanz/Endzeit#vollendung-des-zeitalters[Vollendung des Zeitalters], §mt-28-20, vgl §mt-13-49.
+ }
+ {
+  <i>Auf dem Ölberg sitzen</i>: vgl <a class='kom' href='#Isach-14-4'>Sach&nbsp;14,4</a>.
+ }
+ {
+  <a href='https://renenyffenegger.ch/Biblisches/Synopsen/Endzeitrede.html'>Endzeitrede (Synopse)</a>
  }
  {
   TODO: <i>Kommens</i> (<span class='gr'>παρουσία</span>, Strongs 3952): <a class='kom' href='#I1thes-2-19'>1.&nbsp;Thes&nbsp;2,19</a>.
@@ -76807,9 +76823,6 @@
   <br>Vgl auch mit den «grossen Zeichen» der falschen Christusse und Propheten in <a href='http://bibel.renenyffenegger.ch/mt_24.html#v24'>Vers 24</a> und
   dem «Zeichen des Menschensohnes» in <a href='http://bibel.renenyffenegger.ch/mt_24.html#v30'>Vers 30</a>.
   <br>Vgl auch mit dem Kommen in Vers 27.
- }
- {
-  <i>Auf dem Ölberg sitzen</i>: vgl <a class='kom' href='#Isach-14-4'>Sach&nbsp;14,4</a>.
  }
 #}
 #mt-24-4 {
@@ -120813,7 +120826,7 @@ Galatians 3:15-21  The law does not void God’s promises June 29, 2014
 #}
 #offb-3-16 {
  {
-  TODO: ausspeien, vgl §3mo-18-28
+  <i>ausspeien</i>, vgl §3mo-18-28
  }
 #}
 #offb-3-17 {
@@ -123668,7 +123681,7 @@ Galatians 3:15-21  The law does not void God’s promises June 29, 2014
 #}
 #offb-17-7 {
  {
-  Tier mit → biblisches/Eigene-Uebersetzung/Konkordanz/Sieben-Köpfe-und-zehn-Hörner[7 Köpfe und 10 Hörnern].
+  Tier mit → biblisches/Eigene-Uebersetzung/Konkordanz/Sieben-Köpfe-und-zehn-Hörner[7 Köpfen und 10 Hörnern].
  }
  {
   → biblisches/Eigene-Uebersetzung/Konkordanz/Geheimnis
