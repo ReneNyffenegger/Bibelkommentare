@@ -44853,6 +44853,11 @@
   Der <i>Adar</i> ist wohl der zwölfte Monat (<a href='http://bibel.renenyffenegger.ch/est_3.html#v7'>Est&nbsp;3,7</a>).
  }
 #}
+#esr-6-17 {
+ {
+  Obwohl das Haus Gottes hauptsächlich von den Zurückgekehrten des Südreiches, also Juda (vgl §esr-2-1), gebaut wurde, wurde für ein Opfer für alle Stämme Israels gebracht.
+ }
+#}
 #esr-6-19 {
  {
   Ab hier ist der Text wieder hebräisch, bis <a href='http://bibel.renenyffenegger.ch/esr_7.html#v11'>Esr&nbsp;7,11</a>.
@@ -57788,6 +57793,11 @@
   <i>Moab</i> und <i>Flüchtlinge</i>: <a class='kom' href='#I4mo-21-29'>4.&nbsp;Mo&nbsp;21,29</a>.
  }
 #}
+#jes-16-5 {
+ {
+  <i>Zelt Davids</i> vgl §apg-15-16
+ }
+#}
 #jes-16-8 {
  {
   TODO: Offenbar hat das plurale <span class='he'>שַׁדְמֹות</span> (Strongs 7709) ein singulares Verb, wie auch in <a href='http://bibel.renenyffenegger.ch/hab_3.html#v17'>Hab&nbsp;3,17</a>.
@@ -69595,9 +69605,13 @@
   Dieser Vers wird in §+apg-15-16 zitiert. → biblisches/Personen/Jakobus sagt da, dass
   die Worte der Propheten mit Simon (→ biblisches/Personen/Petrus) Aussage übereinstimmen, dass «Gott zuerst sein Augenmerk darauf richtete, aus
   den Heiden ein Volk für seinen Namen anzuinehmen».
-  <br>
+ <br>
   Beachte den Unterschied von «Überrest → biblisches/Eigene-Uebersetzung/Konkordanz/Edom[Edoms]» hier mit «Übriggebliebenen der Menschen» dort. Die hebräischen Wörter für Edom und Mensch (Adam) sind verwandt:
   <span class='hebr'>אֱדוֹם</span> respektive <span class='hebr'>אָדָם</span>.
+ }
+ {
+  <i>ihre Risse</i>: Das Pronominalsuffix (<span class='hebr'>הֶ֗ן</span>) ist 3. Person feminin Plural, obwohl „die Hütte“ (sukkāh) im Singular steht. Einige Ausleger beziehen dies
+  au ie beiden Häuser Juda und Ephraim.
  }
  {
   Die <i>verfallene Hütte Davids</i> bezieht sich möglicherweise auf §2sam-6-17.
@@ -73721,8 +73735,10 @@
 #}
 #mt-10-23 {
  {
-  Beachte: Paulus hat sich daran gehalten: <a class='kom' href='#Iapg-13-51'>Apg&nbsp;13,51</a> zusammen mit
-  <a href='http://bibel.renenyffenegger.ch/mt_10.html#v14'>Vers 14</a>.
+  Beachte: Paulus hat sich daran gehalten: <a class='kom' href='#Iapg-13-51'>Apg&nbsp;13,51</a> zusammen mit §Vmt-10-14.
+ }
+ {
+  <i>Wenn sie euch verfolgen in der Stadt</i> vgl §mt-23-34
  }
 #}
 #mt-10-24 {
@@ -76705,6 +76721,9 @@
 #mt-23-34 {
  {
   §lk-11-49, vgl §apg-7-52
+ }
+ {
+  <i>verfolgen von Stadt zu Stadt</i> vgl §mt-10-23
  }
 #}
 #mt-23-35 {
@@ -95697,9 +95716,12 @@
 #}
 #apg-15-16 {
  {
-   Verweis: §am-9-11
-   <br>
-   <i>will ich zurückkehren</i> fehlt in §am-9-11, es stammt vielleicht aus §jer-12-15.
+  Verweis: §am-9-11
+ <br>
+  <i>will ich zurückkehren</i> fehlt in §am-9-11, es stammt vielleicht aus §jer-12-15.
+ }
+ {
+  <i>Zelt Davids</i> vgl §jes-16-5
  }
 #}
 #apg-15-17 {
@@ -123956,6 +123978,9 @@ Galatians 3:15-21  The law does not void God’s promises June 29, 2014
 #}
 #offb-18-20 {
  {
+  <i>Gott hat euer Urteil an ihr vollzogen</i> vgl §offb-19-2
+ }
+ {
   <i>Sei fröhlich…</i>: §+jer-51-48.
  }
  {
@@ -124047,7 +124072,7 @@ Galatians 3:15-21  The law does not void God’s promises June 29, 2014
   <i>wahrhaftig und gerecht sind seine Gerichte</i> §offb-16-7
  }
  {
-  <i>Blut seiner Knechte gerächt</i>: §+offb-6-10, §ps-79-10
+  <i>Blut seiner Knechte gerächt</i>: §offb-18-20-24, §+offb-6-10, §ps-79-10
  }
 #}
 #offb-19-3 {
