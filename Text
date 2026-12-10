@@ -24582,6 +24582,11 @@
   TODO: <i>Köstlichkeit</i> wird in Elberfelder mit «Grenze», in KJV mit «bound» übersetzt.
  }
 #}
+#5mo-33-16 {
+ {
+  <i>Wohlgefallen</i>: <span class='hebr'>רְצ֥וֹן</span> (Strongs 7522). Dieses Wort wird in §V5mo-33-23 mit «Huld» übersetzt.
+ }
+#}
 #5mo-33-19 {
  {
   <i>verborgene → biblisches/Eigene-Uebersetzung/Konkordanz/Schatz[Schätze] des Sandes</i>: evtl. sind → Wissenschaft/Chemie/Stoffe/Mineral[Minerale] gemeint.
@@ -24617,6 +24622,9 @@
 #5mo-33-23 {
  {
   <i>Süden</i>: <span class='hebr'>דָּרוֹם</span> (Strongs 1864). Siehe auch <a class='kom' href='#I1mo-12-9'>1.&nbsp;Mo&nbsp;12,9</a>.
+ }
+ {
+  <i>Huld</i>: §+V5mo-33-16
  }
 #}
 #5mo-33-27 {
@@ -47957,6 +47965,9 @@
  {
   <i>Eisernes Zepter</i> vgl §offb-2-27, §offb-12-5, §offb-19-15, §ps-110-2
  }
+ {
+  <i>Warum toben die Völker … Mit eisernem Zepter wirst du sie zermettern</i> vgl §jes-8-9
+ }
 #}
 #ps-2-11 {
  {
@@ -54674,6 +54685,9 @@
    <a href='http://bibel.renenyffenegger.ch/spr_25.html#v9'>Spr&nbsp;25,9</a>, <a href='http://bibel.renenyffenegger.ch/spr_26.html#v21'>Spr&nbsp;26,21</a>,
    <a href='http://bibel.renenyffenegger.ch/spr_30.html#v33'>Spr&nbsp;30,33</a>.
  }
+ {
+  <i>Zank erregen</i> §spr-28-25
+ }
 #}
 #spr-15-20 {
  {
@@ -55506,6 +55520,11 @@
   → biblisches/Eigene-Uebersetzung/Konkordanz/Die-Person-nicht-ansehen, §spr-24-23
  }
 #}
+#spr-28-25 {
+ {
+  <i>Zank erregen</i> §spr-15-18
+ }
+#}
 #spr-28-28 {
  {
   <i>Wenn die Gesetzlosen emporkommen</i> vgl §Vspr-28-12
@@ -56282,7 +56301,7 @@
   <i>Leoparden</i>: Elb05 übersetzt mit «Panther».
  }
  {
-  TODO: Müsste <i>Schenir</i> nicht besster mit 'Senir' wiedergegeben werden?
+  TODO: Müsste <i>Schenir</i> nicht besser mit «Senir» wiedergegeben werden?
   <br>S.a. <a class='kom' href='#I1chr-5-23'>1.&nbsp;Chr&nbsp;5,23</a>.
  }
  {
@@ -57192,6 +57211,11 @@
 #jes-8-8 {
  {
   <i>Immanuel</i>: vgl §mt-1-23 («Gott ist mit uns») und §Vjes-8-10.
+ }
+#}
+#jes-8-9 {
+ {
+  <i>Tobt ihr Völker und werdet zerschmettert</i> vgl §ps-2-1-, §ps-2-9
  }
 #}
 #jes-8-14 {
@@ -67716,6 +67740,11 @@
   Der Widder stiess nicht gegen Osten, möglicherweise, weil er vom Osten kam. Vgl §jes-46-11.
   <br>Vgl die <i>drei</i> Windruchtungen mit den drei Rippen im Maul des Bären (§dan-7-5).
  }
+ {
+  <i>nach seinem Gutdünken handeln</i> §dan-11-3.
+ <br>
+  Evtl. wäre <i>Gutdünken</i> konsistenter mit «Wohlgefallen» übersetzt.
+ }
 #}
 #dan-8-5 {
  {
@@ -67742,10 +67771,7 @@
 #}
 #dan-8-10 {
  {
-   Beachte, dass auch der Drache mit den → biblisches/Eigene-Uebersetzung/Konkordanz/Sieben-Köpfe-und-zehn-Hörner[7 Köpfen und 10 Hörnern] Sterne zur Erde wirft (§offb-12-4).
- }
- {
-  TODO: Gemäss Boris liest der Grundtext «er» statt «es». (Horn im Hebräischen ist feminin und diese Form hier ist sächlich).
+  Beachte, dass auch der Drache mit den → biblisches/Eigene-Uebersetzung/Konkordanz/Sieben-Köpfe-und-zehn-Hörner[7 Köpfen und 10 Hörnern] Sterne zur Erde wirft, §offb-12-4.
  }
 #}
 #dan-8-11 {
@@ -67755,7 +67781,7 @@
   <a href='http://bibel.renenyffenegger.ch/dan_12.html#v11'>Dan&nbsp;12,11</a>.
  }
  {
-  TODO: Horn im Hebräischen ist offenbar weiblich, aber hier steht im Grundtext «er». «es» wäre also in diesem Vers falsch übersetzt. In Vers 12 würde aber «es» dann wieder stimmen.
+  <i>tat es groß</i>: Das Verb ist im Gruntext maskulin (<span class='hebr'>הִגְדִּ֑יל</span>), obwohl Horn weiblich ist.
  }
 #}
 #dan-8-12 {
@@ -68211,12 +68237,18 @@
   siehe <a href='https://biblebento.com/index.html?lxx1i&340.11.1'>Interlinearübersetzung</a>.
  }
  {
+  <i>Schutz</i>: <span class='hebr'>מָע֖וֹז</span>, in §Vdan-11-7 und danach mit «Festung» übersetzt.
+ }
+ {
   TODO: Betreffend Übersetzung, vgl §dan-6-1
  }
 #}
 #dan-11-3 {
  {
   Dieser <i>tapfere König</i> ist wohl → Geschichte/Jahrhundert/4v/Personen/Alexander-der-Grosse.
+ }
+ {
+  <i>nach seinem Gutdünken handeln</i> §dan-8-4, §Vdan-11-7, §Vdan-11-16, §Vdan-11-36
  }
 #}
 #dan-11-4 {
@@ -68244,7 +68276,7 @@
 #}
 #dan-11-15 {
  {
-  TODO: Sollte <i>Streitkräfte des Südens</i> mit «Arme des Südens» übersetzt werden. Vgl §Vdan-11-6, §Vdan-11-26, §Vdan-11-31
+  <i>Streitkräfte des Südens</i> w. «Arme des Südens». Vgl §Vdan-11-6, §Vdan-11-22, §Vdan-11-31
  }
 #}
 #dan-11-16 {
@@ -68260,6 +68292,11 @@
 #dan-11-20 {
  {
    TODO: Dieser Vers enthält <span class='hebr'>אֲחָדִים</span>&lrm;: <a class='kom' href='#I1mo-11-1'>1.&nbsp;Mo&nbsp;11,1</a>.
+ }
+#}
+#dan-11-22 {
+ {
+  <i>die überschwemmenden Streitkräfte</i> w. «Arme der Flut». Vgl §Vdan-11-15
  }
 #}
 #dan-11-24 {
@@ -68319,7 +68356,7 @@
   → biblisches/Eigene-Uebersetzung/Konkordanz/Endzeit#zeit-des-endes[Zeit des Endes] vgl §Vdan-11-27, §Vdan-11-40, §+dan-8-17
  }
  {
-  TODO: Verzieht sich es sich noch bis zur bestimmten Zeit, weil «etwas» zurückhält, §2thes-2-6?
+  Verzieht sich es sich noch bis zur bestimmten Zeit, weil «etwas» zurückhält, §2thes-2-6?
  }
 #}
 #dan-11-36 {
@@ -69452,8 +69489,13 @@
 #}
 #am-5-26 {
  {
+  <i>eures Molochs</i>: od. «eures Königs».
+ }
+ {
   <i>Kaiwan</i> (<span class='hebr'>כִּיּוּן</span>, Strongs 3594), von Stephanus in §+apg-7-43 mit <span class='gr'>Ῥαιφάν</span> (Strongs 4481) wiedergebeben. (Ebenso offenbar auch in der
   → biblisches/Grundtext/LXX[LXX]).
+ <br>
+  Elberfelder übersetzt mit «das Gestell eurer Götzenbilder».
  }
  {
   → biblisches/Eigene-Uebersetzung/Konkordanz/Gott/Götzenbild[Götzenbilder]
@@ -75114,6 +75156,9 @@
  {
   §mk-7-18
  }
+ {
+  <i>Begreift ihr noch nicht</i> vgl §mt-16-9 (im Griechischen dasselbe Verb)
+ }
 #}
 #mt-15-18 {
  {
@@ -75290,6 +75335,9 @@
 #mt-16-9 {
  {
   §mt-14-21
+ }
+ {
+  <i>Versteht ihr noch nicht</i> vgl §mt-15-17 (im Griechischen dasselbe Verb)
  }
 #}
 #mt-16-10 {
@@ -76947,6 +76995,9 @@
   <i>Gräuel der Verwüstung</i>: <span class='gr'>βδελυγμα της ερημωσεως</span>. Diese steht in der LXX in §dan-9-27. Vgl auch §dan-11-31, §mk-13-14
  <br>
   Vgl den Gräuel der Verwüstung mit der Verwüstung Jerusalems, §lk-21-20
+ }
+ {
+  <i>der beachte es</i>: <span class='gr'>νοειτω</span> (Strongs 3539). Evtl. wäre dieses Wort besser mit «der verstehe es» übersetzt.
  }
  {
   Gemäss dem → biblisches/Talmud war → biblisches/Personen/Daniel kein → biblisches/Eigene-Uebersetzung/Konkordanz/Prophet (→ biblisches/Talmud/Sedarim/Moed/Megilla#megilla-3a-daniel-kein-prophet[Megilla 3a]).
@@ -105383,7 +105434,7 @@
   <i>Habsucht</i> siehe §+mk-7-22.
  }
  {
-  <i>bitten</i> <span class='gr'>παρακαλέω</span> (Strongs 3870), in KJV mit «exhort», in Sch2K (möglicherweise besster) mit «ermahnen» übersetzt.
+  <i>bitten</i> <span class='gr'>παρακαλέω</span> (Strongs 3870), in KJV mit «exhort», in Sch2K (möglicherweise besser) mit «ermahnen» übersetzt.
  }
  {
   <i>Ich hielt es für nötig</i>, §phil-2-25
@@ -107496,6 +107547,9 @@ Galatians 3:15-21  The law does not void God’s promises June 29, 2014
  {
   <i>Kraft</i>: <a class='kom' href='#Iroem-1-16'>Röm&nbsp;1,16</a>.
   <br>Vgl <a href='http://bibel.renenyffenegger.ch/phil_3.html#v10'>Phil&nbsp;3,10</a>.
+ }
+ {
+  <i>verstehen</i>: <span class='gr'>νοουμεν</span> (Strongs 3539). In Elberfelder mit «erdenken» übersetzt.
  }
 #}
 #eph-3-21 {
@@ -122532,7 +122586,7 @@ Galatians 3:15-21  The law does not void God’s promises June 29, 2014
 #offb-12-4 {
  {
    <i>Fallende Sterne</i>: <a class='kom' href='#Ioffb-6-13'>Offb&nbsp;6,13</a>.
-   <br>
+  <br>
    Beachte, dass auch das kleine Horn Sterne auf die Erde niederwirft: §dan-8-10.
  }
  {
