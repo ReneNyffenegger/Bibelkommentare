@@ -50319,7 +50319,10 @@
 #}
 #ps-69-3 {
  {
-  <i>Schlamm</i>: vgl Vers 15. Vgl auch <a href='http://bibel.renenyffenegger.ch/jer_38.html#v6'>Jer 38,6-13</a>.
+  <i>Schlamm</i>: vgl §Vps-69-15. Vgl auch §jer-38-6-13.
+ }
+ {
+  <i>Flut</i> §Vps-69-16
  }
 #}
 #ps-69-5 {
@@ -57212,6 +57215,9 @@
  {
   <i>Immanuel</i>: vgl §mt-1-23 («Gott ist mit uns») und §Vjes-8-10.
  }
+ {
+  <i>bis an den Hals</i> §jes-30-28. Beachte, das in beiden Versen auch das Wort <span class='hebr'>שָׁטַף</span> (Strongs 7857) vorkommt.
+ }
 #}
 #jes-8-9 {
  {
@@ -58632,6 +58638,11 @@
  }
  {
   <i>verzehrendes Feuer</i>: §+5mo-4-26
+ }
+#}
+#jes-30-28 {
+ {
+  <i>bis an den Hals</i> §jes-8-8
  }
 #}
 #jes-30-30 {
@@ -65194,6 +65205,11 @@
   <i>Friede! obwohl kein Friede da ist</i> vgl §jer-23-17, §1thes-5-3
  }
 #}
+#hes-13-13 {
+ {
+  Vgl §hes-38-22
+ }
+#}
 #hes-13-15 {
  {
   <i>Ich werde meinen Grimm vollenden</i> §hes-7-8, §hes-20-8, §dan-11-36
@@ -66371,7 +66387,7 @@
 #}
 #hes-38-22 {
  {
-  Vgl mit 1. Posaune aus <a href='http://bibel.renenyffenegger.ch/offb_8.html#v7'>Offb&nbsp;8,7</a>.
+  Vgl mit §hes-13-13 und 1. Posaune aus §offb-8-7.
  }
 #}
 @}
@@ -68097,6 +68113,9 @@
  {
   <i>Festbeschlossenes und Verwüstungen</i>: §+jes-10-22
  }
+ {
+  <i>überströmende Flut</i> (<span class='hebr'>שֶּׁ֔טֶף</span>, Strongs 7858)  vgl §dan-11-22
+ }
 #}
 #dan-9-27 {
  {
@@ -68279,6 +68298,11 @@
   <i>Schössling und Spross</i>: <a class='kom' href='#Ijes-11-1'>Jes&nbsp;11,1</a>.
  }
 #}
+#dan-11-10 {
+ {
+  <i>überschwemmen</i> vgl §Vdan-11-22, §Vdan-11-26
+ }
+#}
 #dan-11-15 {
  {
   <i>Streitkräfte des Südens</i> w. «Arme des Südens». Vgl §Vdan-11-6, §Vdan-11-22, §Vdan-11-31
@@ -68301,7 +68325,10 @@
 #}
 #dan-11-22 {
  {
-  <i>die überschwemmenden Streitkräfte</i> w. «Arme der Flut». Vgl §Vdan-11-15
+  <i>die überschwemmenden Streitkräfte</i> w. «Arme der Flut». Vgl V§dan-11-15, §dan-9-26
+ }
+ {
+  <i>überschwemmt werden</i> vgl §Vdan-11-10
  }
 #}
 #dan-11-24 {
