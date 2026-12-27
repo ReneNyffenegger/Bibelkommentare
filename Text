@@ -8736,6 +8736,11 @@
   TODO: Ist das derselbe König, wie der in §2mo-1-8 erwähnt wird.
  }
 #}
+#2mo-2-24 {
+ {
+  <i>Des Bundes mit Abraham, Isaak und Jakob gedenken</i> vgl §2mo-6-3-ff
+ }
+#}
 #2mo-2-25 {
  {
   <i>Und Gott weiß</i>: Elb05 übersetzt mit «und Gott nahm Kenntnis von ihnen.», Sch2k mit «und Gott nahm sich ihrer an», KJV mit «and God had respect unto them».
@@ -9101,6 +9106,11 @@
 #2mo-6-4 {
  {
   <i>Fremdling</i>: <a class='kom' href='#I1mo-15-13'>1.&nbsp;Mo&nbsp;15,13</a>.
+ }
+#}
+#2mo-6-5 {
+ {
+  <i>Ich habe meines Bundes gedacht</i> vgl §2mo-2-24
  }
 #}
 #2mo-6-6 {
@@ -11846,6 +11856,11 @@
   <i>Ich werde die Hornisse vor dir hersenden</i>: §5mo-7-20, §jos-24-12, vgl §V2mo-23-20, §+2mo-33-2
  }
 #}
+#2mo-23-32 {
+ {
+  vgl §2mo-34-15
+ }
+#}
 #2mo-23-33 {
  {
   <i>es würde dir zum Fallstrick sein</i> vgl §2mo-34-12, §5mo-7-16, §ri-8-27, §ps-106-36
@@ -13647,6 +13662,11 @@
   TODO: Siehe typographische Ähnlichkeit in <a class='kom' href='#I5mo-6-4'>5.&nbsp;Mo&nbsp;6,4</a>.
  }
 #}
+#2mo-34-15 {
+ {
+  <i>dass du nicht enen Bund machest …</i> vgl §2mo-23-32
+ }
+#}
 #2mo-34-18 {
  {
   → biblisches/Eigene-Uebersetzung/Konkordanz/Fest/Ungesäuertes
@@ -13671,11 +13691,14 @@
 #}
 #2mo-34-22 {
  {
+  <i>Fest der Wochen</i>: <span class='hebr'>חַ֤ג שָׁבֻעֹת֙</span>, vgl §4mo-28-26, §5mo-16-10
+ }
+ {
   <i>Fest der Einsammlung</i> §2mo-23-16
  }
  {
-   <i>Umlauf des Jahres</i> (Strongs 8141 8622), vgl §2chr-24-23.
-   <br>Siehe auch §+2sam-11-1.
+  <i>Umlauf des Jahres</i> (Strongs 8141 8622), vgl §2chr-24-23.
+  <br>Siehe auch §+2sam-11-1.
  }
 #}
 #2mo-34-23 {
@@ -13709,7 +13732,7 @@
   Siehe <a class='kom' href='#I2mo-31-18'>2.&nbsp;Mo&nbsp;31,18</a>.
  }
  {
-  → biblisches/Eigene-Uebersetzung/Konkordanz/Gesetz/Zehn-Worte
+  Die → biblisches/Eigene-Uebersetzung/Konkordanz/Gesetz/Zehn-Worte[zehn Worte] auf zwei steinerne Tafeln schreiben, §5mo-4-13
  }
  {
   TODO: <b>Zehn Worte</b> Vgl <a href='http://bibel.renenyffenegger.ch/5mo_4.html#v13'>5.&nbsp;Mo&nbsp;4,13</a>, wo Mose (offenbar?) den Erhalt der <i>ersten</i> Tafeln
@@ -20530,12 +20553,11 @@
 #}
 #4mo-28-26 {
  {
-  TODO: Es gibt offenbar ein Speisopfer und ein <i>neues</i> Speisopfer.
+  <i>an eurem Wochenfsest</i>: <span class='hebr'>בְּשָׁבֻעֹ֖תֵיכֶ֑ם</span>. Im Grundtext kommt das Wort für Fest (<span class='hebr'>חָג</span>, Strongs 2282) nicht vor, vgl §2mo-34-22.
+  Luther 1912 übersetzt mit «… wenn eure Wochen um sind …».
  }
  {
-  Im Grundtext kommt das Wort für Fest (<span class='hebr'>חָג</span>, Strongs 2282) nicht vor.
-  Luther 1912 übersetzt 'Und der Tag der Erstlinge, wenn ihr opfert das neue Speisopfer dem HERRN, wenn eure Wochen um sind, soll heilig heißen, daß ihr
-  zusammenkommt; keine Dienstarbeit sollt ihr da tun'.
+  TODO: Es gibt offenbar ein Speisopfer und ein <i>neues</i> Speisopfer.
  }
 #}
 @}
@@ -21852,7 +21874,7 @@
 #}
 #5mo-4-13 {
  {
-  → biblisches/Eigene-Uebersetzung/Konkordanz/Gesetz/Zehn-Worte
+  Die → biblisches/Eigene-Uebersetzung/Konkordanz/Gesetz/Zehn-Worte[zehn Worte] auf zwei steinerne Tafeln schreiben, §2mo-34-28, vgl §5mo-9-11
  }
 #}
 #5mo-4-15 {
@@ -22452,6 +22474,11 @@
   → biblisches/Eigene-Uebersetzung/Konkordanz/Finger/Gottes, vgl §2mo-31-18
  }
 #}
+#5mo-9-11 {
+ {
+  Vgl §5mo-4-13
+ }
+#}
 #5mo-9-12 {
  {
    Vgl §2mo-32-7-ff
@@ -22993,6 +23020,9 @@
  {
   <i>Geschäft deiner Hand</i> §+5mo-12-7
  }
+ {
+  <i>Fest der Wochen</i>: §+2mo-34-22
+ }
 #}
 #5mo-15-11 {
  {
@@ -23056,7 +23086,7 @@
 #}
 #5mo-16-9 {
  {
-  → biblisches/Eigene-Uebersetzung/Konkordanz/Fest/Wochen
+  <i>Sieben Wochen</i>: <span class='hebr'>שִׁבְעָ֥ה שָׁבֻעֹ֖ת</span> u. <span class='hebr'>שִׁבְעָ֖ה שָׁבֻעֽוֹת</span>, vgl → biblisches/Eigene-Uebersetzung/Konkordanz/Fest/Wochen, §dan-9-25.
  }
 #}
 #5mo-16-11 {
@@ -68034,6 +68064,10 @@
   <a class='kom' href='#I3mo-12-5'>3.&nbsp;Mo&nbsp;12,5</a>.
  }
  {
+  <i>sind bestimmt</i>: <span class='hebr'>נֶחְתַּ֥ךְ</span> (Strongs 2852) bedeutet wörtlich angeblich «abgeschnitten». Das Wort steht in der 3. Person Einzahl
+  und stimmt damit nicht mit der Mehrzahlform von Wochen (<span class='hebr'>שָׁבֻעִ֨ים</span>) überein.
+ }
+ {
   <i>Übertretung</i>: §dan-8-12
  }
  {
@@ -68088,6 +68122,9 @@
   Das Verb <span class='hebr'>תָּשׁוּב֙</span> ist offenbar sowohl die Form für 3. Pers. f. sg wie auch 2. Pers. m. sg. Achim Klein geht vom zweiten aus und deutet es als Anrede an Daniel.
  }
  {
+  <i>sieben Wochen</i>: <span class='hebr'>שָׁבֻעִ֖ים שִׁבְעָ֑ה</span>, vgl §5mo-16-9
+ }
+ {
   Im Masoretischen Text werden <i>sieben Wochen</i> und <i>zweiundsechzig Wochen</i> mit einem Atnah (<span class='hebr'>ˆ</span>) getrennt. McComiskey sagt, dies bedeute, daß
   die Zeit bis auf den Gesalbten, den Fürsten, 7 Wochen sind. Entsprechend übersetzt zum Beispiel die Zürcher Bibel mit
  «Von der Zeit an, … bis ein Gesalbter, …kommt, sind es sieben Wochen; und zweiundsechzig Wochen lang werden Plätze und Strassen wiederhergestellt …».
@@ -68107,8 +68144,9 @@
 #dan-9-26 {
  {
   <i>Zerstörung der Stadt und des Heiligtums</i>: §mt-24-2, §lk-21-6, §lk-21-20
- <br>
-  <i>Krieg</i>: vgl §mt-24-6, §lk-21-9 (nicht das Ende)
+ }
+ {
+  Hier wird angedeutet, dass es Krieg bis zum Ende geben wird, gemäss §mt-24-6 und §lk-21-9 bedeutet aber Krieg noch nicht das Ende.
  }
  {
   <i>Festbeschlossenes und Verwüstungen</i>: §+jes-10-22
@@ -68162,9 +68200,7 @@
 #}
 #dan-10-2 {
  {
-   Im Hebräischen folgt der Woche (<span class='hebr'>שָׁבֻעִ֖ים</span>) noch Tag (<span class='hebr'>יָמִֽים</span>).
-   Ebenso in <a href='http://bibel.renenyffenegger.ch/dan_10.html#v3'>Vers 3</a>. Dies im Gegensatz zu
-   <a href='http://bibel.renenyffenegger.ch/dan_9.html#v24'>Dan 9,24-27</a>.
+  <i>Wochen</i>: Eigentlich etwa «Wochen von Tagen» (<span class='hebr'>שָׁבֻעִ֖ים יָמִֽים</span>), ebenso in §Vdan-10-3. Dies im Gegensatz zu §dan-9-24-27.
  }
 #}
 #dan-10-3 {
